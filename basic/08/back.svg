@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>МИГ ДОСТАВКА</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#e9edf0"/>
+<rect x="66" y="19" width="22" height="17" rx="2" fill="#e39a32"/>
+<path d="M60 26 H66 V36 H91 L88 28 H84" fill="none" stroke="#22394b" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="68" cy="39" r="4" fill="#22394b"/>
+<circle cx="86" cy="39" r="4" fill="#22394b"/>
+<path d="M58 16 H72 M54 21 H64 M55 31 H61" fill="none" stroke="#22394b" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="59" height="54" rx="0" fill="#e9edf0"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="5" font-weight="bold" fill="#22394b" text-anchor="start">МИГ ДОСТАВКА</text>
+<text x="6" y="15" font-family="Arial, DejaVu Sans" font-size="3" font-weight="normal" fill="#22394b" text-anchor="start">курьерская служба</text>
+<rect x="6" y="18" width="42" height="0.45" rx="0" fill="#e39a32"/>
+<text x="6" y="24" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#22394b" text-anchor="start">Городская доставка • ежедневно</text>
+<text x="6" y="32" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#22394b" text-anchor="start">г. Ваш город, ул. Примерная, 1</text>
+<text x="6" y="40" font-family="Arial, DejaVu Sans" font-size="3.3" font-weight="bold" fill="#22394b" text-anchor="start">+7 (900) 000-00-00</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.8" font-weight="normal" fill="#22394b" text-anchor="start">hello@example.com</text>
+</svg>

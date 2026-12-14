@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>КАДР 24</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#24262c"/>
+<rect x="64" y="17" width="26" height="22" rx="3" fill="#68d0bd"/>
+<rect x="69" y="13" width="10" height="5" rx="1" fill="#68d0bd"/>
+<circle cx="77" cy="28" r="8" fill="#f4f3ef"/>
+<circle cx="77" cy="28" r="5" fill="#24262c"/>
+<path d="M65 45 L89 9" fill="none" stroke="#68d0bd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="2.6" font-weight="normal" fill="#f4f3ef" text-anchor="start">ВИДЕОГРАФ / МОНТАЖЁР</text>
+<rect x="6" y="13" width="12" height="0.8" rx="0" fill="#68d0bd"/>
+<text x="6" y="27" font-family="Arial, DejaVu Sans" font-size="8" font-weight="bold" fill="#f4f3ef" text-anchor="start">КАДР 24</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.4" font-weight="normal" fill="#f4f3ef" text-anchor="start">ВАШ БРЕНД  /  ВАШ СТИЛЬ</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>Тихий кофе</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#f5e7d4"/>
+<path d="M66 22 L85 22 L83 36 Q75 43 68 36 Z" fill="#b77951" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85 24 C96 20 95 36 84 34" fill="none" stroke="#603c32" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 43 H90" fill="none" stroke="#603c32" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73 18 Q67 12 74 7 M80 18 Q86 12 80 7" fill="none" stroke="#603c32" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="2.6" font-weight="normal" fill="#603c32" text-anchor="start">КОФЕЙНЯ</text>
+<rect x="6" y="13" width="12" height="0.8" rx="0" fill="#b77951"/>
+<text x="6" y="27" font-family="Georgia, DejaVu Serif" font-size="8" font-weight="bold" fill="#603c32" text-anchor="start">Тихий кофе</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.4" font-weight="normal" fill="#603c32" text-anchor="start">ВАШ БРЕНД  /  ВАШ СТИЛЬ</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>САД &amp; СОК</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#fff1d5"/>
+<circle cx="80" cy="12" r="10" fill="#f3a83b"/>
+<path d="M80 3 Q82 -6 89 -3 Q88 3 80 3" fill="#294c3c" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="69" cy="34" r="10" fill="#f3a83b"/>
+<path d="M69 25 Q71 16 78 19 Q77 25 69 25" fill="#294c3c" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="92" cy="44" r="10" fill="#f3a83b"/>
+<path d="M92 35 Q94 26 101 29 Q100 35 92 35" fill="#294c3c" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="2.6" font-weight="normal" fill="#294c3c" text-anchor="start">СВЕЖИЕ ФРУКТЫ</text>
+<rect x="6" y="13" width="12" height="0.8" rx="0" fill="#f3a83b"/>
+<text x="6" y="27" font-family="Arial, DejaVu Sans" font-size="8" font-weight="bold" fill="#294c3c" text-anchor="start">САД &amp; СОК</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.4" font-weight="normal" fill="#294c3c" text-anchor="start">ВАШ БРЕНД  /  ВАШ СТИЛЬ</text>
+</svg>

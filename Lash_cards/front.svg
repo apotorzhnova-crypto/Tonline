@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="94mm" height="54mm" viewBox="-2 -2 94 54">
+<rect id="background" x="-2" y="-2" width="94" height="54" fill="#171717"/>
+<g id="left-eye">
+<path d="M 20.600 17.400 C 25.000 21.800 29.000 22.400 34.400 21.100 C 37.700 20.300 39.700 19.700 40.600 21.800" fill="none" stroke="#fff" stroke-width="0.21" stroke-linecap="round"/>
+<path d="M 20.600 17.400 C 24.200 23.100 30.100 23.200 35.200 21.800 C 38.100 21.000 39.500 20.400 40.600 21.800" fill="none" stroke="#fff" stroke-width="0.18" stroke-linecap="round"/>
+<path d="M 21.400 18.600 C 20.077 19.977 17.500 17.350 15.800 17.000 C 17.700 17.050 20.430 19.945 21.880 18.660" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 22.204 19.079 C 20.950 20.709 17.750 18.850 16.050 18.500 C 17.950 18.550 21.340 20.671 22.684 19.139" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 23.009 19.549 C 21.822 21.416 18.000 20.350 16.300 20.000 C 18.200 20.050 22.248 21.373 23.489 19.609" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 23.813 20.004 C 22.692 22.089 18.250 21.850 16.550 21.500 C 18.450 21.550 23.153 22.040 24.293 20.064" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 24.617 20.435 C 23.561 22.716 21.265 23.679 19.565 23.329 C 21.465 23.379 24.057 22.662 25.097 20.495" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 25.422 20.836 C 24.428 23.287 22.554 24.433 20.854 24.083 C 22.754 24.133 24.958 23.230 25.902 20.896" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 26.226 21.198 C 25.294 23.795 23.832 25.132 22.132 24.782 C 24.032 24.832 25.857 23.735 26.706 21.258" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 27.030 21.517 C 26.158 24.231 25.098 25.763 23.398 25.413 C 25.298 25.463 26.754 24.168 27.510 21.577" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 27.835 21.787 C 27.021 24.587 26.352 26.313 24.652 25.963 C 26.552 26.013 27.648 24.522 28.315 21.847" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 28.639 22.004 C 27.882 24.860 27.593 26.772 25.893 26.422 C 27.793 26.472 28.540 24.793 29.119 22.064" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 29.443 22.163 C 28.742 25.043 28.822 27.128 27.122 26.778 C 29.022 26.828 29.429 24.976 29.923 22.223" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 30.248 22.262 C 29.599 25.134 30.037 27.375 28.337 27.025 C 30.237 27.075 30.316 25.067 30.728 22.322" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 31.052 22.300 C 30.455 25.132 31.239 27.504 29.539 27.154 C 31.439 27.204 31.199 25.066 31.532 22.360" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 31.857 22.275 C 31.309 25.036 32.425 27.511 30.725 27.161 C 32.625 27.211 32.080 24.972 32.337 22.335" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 32.661 22.189 C 32.162 24.848 33.597 27.392 31.897 27.042 C 33.797 27.092 32.958 24.786 33.141 22.249" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 33.465 22.042 C 33.012 24.571 34.752 27.147 33.052 26.797 C 34.952 26.847 33.833 24.512 33.945 22.102" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 34.270 21.837 C 33.859 24.208 35.891 26.777 34.191 26.427 C 36.091 26.477 34.704 24.152 34.750 21.897" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 35.074 21.578 C 34.705 23.765 37.011 26.283 35.311 25.933 C 37.211 25.983 35.571 23.714 35.554 21.638" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 35.878 21.269 C 35.547 23.249 38.111 25.672 36.411 25.322 C 38.311 25.372 36.435 23.203 36.358 21.329" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 36.683 20.915 C 36.387 22.667 39.189 24.950 37.489 24.600 C 39.389 24.650 37.294 22.627 37.163 20.975" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 37.487 20.522 C 37.224 22.030 40.244 24.126 38.544 23.776 C 40.444 23.826 38.148 21.995 37.967 20.582" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 38.291 20.097 C 38.058 21.345 41.270 23.210 39.570 22.860 C 41.470 22.910 38.997 21.316 38.771 20.157" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 39.096 19.647 C 38.886 20.624 42.262 22.216 40.562 21.866 C 42.462 21.916 39.839 20.602 39.576 19.707" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 39.900 19.179 C 39.708 19.878 43.200 21.156 41.500 20.806 C 43.400 20.856 40.670 19.862 40.380 19.239" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+</g>
+<g id="right-eye">
+<path d="M 69.400 17.400 C 65.000 21.800 61.000 22.400 55.600 21.100 C 52.300 20.300 50.300 19.700 49.400 21.800" fill="none" stroke="#fff" stroke-width="0.21" stroke-linecap="round"/>
+<path d="M 69.400 17.400 C 65.800 23.100 59.900 23.200 54.800 21.800 C 51.900 21.000 50.500 20.400 49.400 21.800" fill="none" stroke="#fff" stroke-width="0.18" stroke-linecap="round"/>
+<path d="M 68.600 18.600 C 69.923 19.977 72.500 17.350 74.200 17.000 C 72.300 17.050 69.570 19.945 68.120 18.660" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 67.796 19.079 C 69.050 20.709 72.250 18.850 73.950 18.500 C 72.050 18.550 68.660 20.671 67.316 19.139" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 66.991 19.549 C 68.178 21.416 72.000 20.350 73.700 20.000 C 71.800 20.050 67.752 21.373 66.511 19.609" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 66.187 20.004 C 67.308 22.089 71.750 21.850 73.450 21.500 C 71.550 21.550 66.847 22.040 65.707 20.064" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 65.383 20.435 C 66.439 22.716 68.735 23.679 70.435 23.329 C 68.535 23.379 65.943 22.662 64.903 20.495" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 64.578 20.836 C 65.572 23.287 67.446 24.433 69.146 24.083 C 67.246 24.133 65.042 23.230 64.098 20.896" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 63.774 21.198 C 64.706 23.795 66.168 25.132 67.868 24.782 C 65.968 24.832 64.143 23.735 63.294 21.258" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 62.970 21.517 C 63.842 24.231 64.902 25.763 66.602 25.413 C 64.702 25.463 63.246 24.168 62.490 21.577" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 62.165 21.787 C 62.979 24.587 63.648 26.313 65.348 25.963 C 63.448 26.013 62.352 24.522 61.685 21.847" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 61.361 22.004 C 62.118 24.860 62.407 26.772 64.107 26.422 C 62.207 26.472 61.460 24.793 60.881 22.064" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 60.557 22.163 C 61.258 25.043 61.178 27.128 62.878 26.778 C 60.978 26.828 60.571 24.976 60.077 22.223" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 59.752 22.262 C 60.401 25.134 59.963 27.375 61.663 27.025 C 59.763 27.075 59.684 25.067 59.272 22.322" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 58.948 22.300 C 59.545 25.132 58.761 27.504 60.461 27.154 C 58.561 27.204 58.801 25.066 58.468 22.360" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 58.143 22.275 C 58.691 25.036 57.575 27.511 59.275 27.161 C 57.375 27.211 57.920 24.972 57.663 22.335" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 57.339 22.189 C 57.838 24.848 56.403 27.392 58.103 27.042 C 56.203 27.092 57.042 24.786 56.859 22.249" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 56.535 22.042 C 56.988 24.571 55.248 27.147 56.948 26.797 C 55.048 26.847 56.167 24.512 56.055 22.102" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 55.730 21.837 C 56.141 24.208 54.109 26.777 55.809 26.427 C 53.909 26.477 55.296 24.152 55.250 21.897" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 54.926 21.578 C 55.295 23.765 52.989 26.283 54.689 25.933 C 52.789 25.983 54.429 23.714 54.446 21.638" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 54.122 21.269 C 54.453 23.249 51.889 25.672 53.589 25.322 C 51.689 25.372 53.565 23.203 53.642 21.329" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 53.317 20.915 C 53.613 22.667 50.811 24.950 52.511 24.600 C 50.611 24.650 52.706 22.627 52.837 20.975" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 52.513 20.522 C 52.776 22.030 49.756 24.126 51.456 23.776 C 49.556 23.826 51.852 21.995 52.033 20.582" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 51.709 20.097 C 51.942 21.345 48.730 23.210 50.430 22.860 C 48.530 22.910 51.003 21.316 51.229 20.157" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 50.904 19.647 C 51.114 20.624 47.738 22.216 49.438 21.866 C 47.538 21.916 50.161 20.602 50.424 19.707" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+<path d="M 50.100 19.179 C 50.292 19.878 46.800 21.156 48.500 20.806 C 46.600 20.856 49.330 19.862 49.620 19.239" fill="none" stroke="#fff" stroke-width="0.145" stroke-linecap="round"/>
+</g>
+<text x="0" y="0" transform="translate(12.6039 42.4) scale(1.00000 1)" font-family="Noto Sans Light" font-style="italic" font-weight="normal" font-size="6.6" fill="#fff">АНАСТАСИЯ БЕУШЕВА</text>
+<text x="0" y="0" transform="translate(35.6862 46.6) scale(1.00000 1)" font-family="Noto Sans" font-style="normal" font-weight="normal" font-size="1.85" fill="#fff">мастер по ресницам</text>
+</svg>

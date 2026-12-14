@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>БЛЕСК</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#4c2940"/>
+<rect x="68" y="8" width="8" height="14" rx="4" fill="#d49b9d"/>
+<path d="M70 15 Q72 14.64 72 13 Q72.36 15 74 15 Q72 15.36 72 17 Q71.64 15 70 15" fill="#4c2940" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="79" y="20" width="8" height="14" rx="4" fill="#d49b9d"/>
+<path d="M81 27 Q83 26.64 83 25 Q83.36 27 85 27 Q83 27.36 83 29 Q82.64 27 81 27" fill="#4c2940" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="68" y="32" width="8" height="14" rx="4" fill="#d49b9d"/>
+<path d="M70 39 Q72 38.64 72 37 Q72.36 39 74 39 Q72 39.36 72 41 Q71.64 39 70 39" fill="#4c2940" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="59" height="54" rx="0" fill="#4c2940"/>
+<text x="6" y="10" font-family="Georgia, DejaVu Serif" font-size="5" font-weight="bold" fill="#f8d8c6" text-anchor="start">БЛЕСК</text>
+<text x="6" y="15" font-family="Arial, DejaVu Sans" font-size="3" font-weight="normal" fill="#f8d8c6" text-anchor="start">ногтевая студия</text>
+<rect x="6" y="18" width="42" height="0.45" rx="0" fill="#d49b9d"/>
+<text x="6" y="24" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#f8d8c6" text-anchor="start">Маникюр • педикюр • уход</text>
+<circle cx="9.0" cy="30" r="2.1" fill="none" stroke="#f8d8c6" stroke-width=".35"/>
+<circle cx="14.7" cy="30" r="2.1" fill="none" stroke="#f8d8c6" stroke-width=".35"/>
+<circle cx="20.4" cy="30" r="2.1" fill="none" stroke="#f8d8c6" stroke-width=".35"/>
+<circle cx="26.1" cy="30" r="2.1" fill="none" stroke="#f8d8c6" stroke-width=".35"/>
+<circle cx="31.8" cy="30" r="2.1" fill="none" stroke="#f8d8c6" stroke-width=".35"/>
+<circle cx="37.5" cy="30" r="2.1" fill="none" stroke="#f8d8c6" stroke-width=".35"/>
+<circle cx="43.2" cy="30" r="2.1" fill="none" stroke="#f8d8c6" stroke-width=".35"/>
+<circle cx="48.9" cy="30" r="2.1" fill="none" stroke="#f8d8c6" stroke-width=".35"/>
+<text x="6" y="35" font-family="Arial, DejaVu Sans" font-size="2.5" font-weight="normal" fill="#f8d8c6" text-anchor="start">8-й визит — подарок</text>
+<text x="6" y="40" font-family="Arial, DejaVu Sans" font-size="3.3" font-weight="bold" fill="#f8d8c6" text-anchor="start">+7 (900) 000-00-00</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.8" font-weight="normal" fill="#f8d8c6" text-anchor="start">hello@example.com</text>
+</svg>

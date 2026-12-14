@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>МЯТНЫЙ САД</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#f4eee4"/>
+<path d="M78 20 Q70 10 78 5 Q86 10 78 20" fill="#b98b9a" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 6 L78 22" fill="none" stroke="#526b60" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88 34 Q80 24 88 19 Q96 24 88 34" fill="#b98b9a" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88 20 L88 36" fill="none" stroke="#526b60" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72 49 Q64 39 72 34 Q80 39 72 49" fill="#b98b9a" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72 35 L72 51" fill="none" stroke="#526b60" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 59 Q84 49 92 44 Q100 49 92 59" fill="#b98b9a" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 45 L92 61" fill="none" stroke="#526b60" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 13 Q54 3 62 -2 Q70 3 62 13" fill="#b98b9a" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 -1 L62 15" fill="none" stroke="#526b60" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="59" height="54" rx="0" fill="#f4eee4"/>
+<text x="6" y="10" font-family="Georgia, DejaVu Serif" font-size="5" font-weight="bold" fill="#526b60" text-anchor="start">МЯТНЫЙ САД</text>
+<text x="6" y="15" font-family="Arial, DejaVu Sans" font-size="3" font-weight="normal" fill="#526b60" text-anchor="start">цветочный бутик</text>
+<rect x="6" y="18" width="42" height="0.45" rx="0" fill="#b98b9a"/>
+<text x="6" y="24" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#526b60" text-anchor="start">Букеты • композиции • декор</text>
+<text x="6" y="32" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#526b60" text-anchor="start">г. Ваш город, ул. Примерная, 1</text>
+<text x="6" y="40" font-family="Arial, DejaVu Sans" font-size="3.3" font-weight="bold" fill="#526b60" text-anchor="start">+7 (900) 000-00-00</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.8" font-weight="normal" fill="#526b60" text-anchor="start">hello@example.com</text>
+</svg>

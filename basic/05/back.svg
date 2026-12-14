@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>Тихий кофе</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#f5e7d4"/>
+<path d="M66 22 L85 22 L83 36 Q75 43 68 36 Z" fill="#b77951" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M85 24 C96 20 95 36 84 34" fill="none" stroke="#603c32" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 43 H90" fill="none" stroke="#603c32" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73 18 Q67 12 74 7 M80 18 Q86 12 80 7" fill="none" stroke="#603c32" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="59" height="54" rx="0" fill="#f5e7d4"/>
+<text x="6" y="10" font-family="Georgia, DejaVu Serif" font-size="5" font-weight="bold" fill="#603c32" text-anchor="start">Тихий кофе</text>
+<text x="6" y="15" font-family="Arial, DejaVu Sans" font-size="3" font-weight="normal" fill="#603c32" text-anchor="start">кофейня</text>
+<rect x="6" y="18" width="42" height="0.45" rx="0" fill="#b77951"/>
+<text x="6" y="24" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#603c32" text-anchor="start">Кофе • десерты • завтраки</text>
+<circle cx="9.0" cy="30" r="2.1" fill="none" stroke="#603c32" stroke-width=".35"/>
+<circle cx="14.7" cy="30" r="2.1" fill="none" stroke="#603c32" stroke-width=".35"/>
+<circle cx="20.4" cy="30" r="2.1" fill="none" stroke="#603c32" stroke-width=".35"/>
+<circle cx="26.1" cy="30" r="2.1" fill="none" stroke="#603c32" stroke-width=".35"/>
+<circle cx="31.8" cy="30" r="2.1" fill="none" stroke="#603c32" stroke-width=".35"/>
+<circle cx="37.5" cy="30" r="2.1" fill="none" stroke="#603c32" stroke-width=".35"/>
+<circle cx="43.2" cy="30" r="2.1" fill="none" stroke="#603c32" stroke-width=".35"/>
+<circle cx="48.9" cy="30" r="2.1" fill="none" stroke="#603c32" stroke-width=".35"/>
+<text x="6" y="35" font-family="Arial, DejaVu Sans" font-size="2.5" font-weight="normal" fill="#603c32" text-anchor="start">8-й визит — подарок</text>
+<text x="6" y="40" font-family="Arial, DejaVu Sans" font-size="3.3" font-weight="bold" fill="#603c32" text-anchor="start">+7 (900) 000-00-00</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.8" font-weight="normal" fill="#603c32" text-anchor="start">hello@example.com</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>Сладкая ветка</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#623b63"/>
+<circle cx="72" cy="36" r="9" fill="#f4b4a9"/>
+<circle cx="88" cy="40" r="9" fill="#f4b4a9"/>
+<path d="M72 29 Q72 14 82 7 Q84 24 88 31" fill="none" stroke="#fff4e8" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 8 Q65 4 65 15 Q76 18 82 8" fill="#fff4e8" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="2.6" font-weight="normal" fill="#fff4e8" text-anchor="start">КОНДИТЕРСКАЯ</text>
+<rect x="6" y="13" width="12" height="0.8" rx="0" fill="#f4b4a9"/>
+<text x="6" y="27" font-family="Georgia, DejaVu Serif" font-size="7.076923076923077" font-weight="bold" fill="#fff4e8" text-anchor="start">Сладкая ветка</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.4" font-weight="normal" fill="#fff4e8" text-anchor="start">ВАШ БРЕНД  /  ВАШ СТИЛЬ</text>
+</svg>

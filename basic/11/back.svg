@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>КАДР 24</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#24262c"/>
+<rect x="64" y="17" width="26" height="22" rx="3" fill="#68d0bd"/>
+<rect x="69" y="13" width="10" height="5" rx="1" fill="#68d0bd"/>
+<circle cx="77" cy="28" r="8" fill="#f4f3ef"/>
+<circle cx="77" cy="28" r="5" fill="#24262c"/>
+<path d="M65 45 L89 9" fill="none" stroke="#68d0bd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="59" height="54" rx="0" fill="#24262c"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="5" font-weight="bold" fill="#f4f3ef" text-anchor="start">КАДР 24</text>
+<text x="6" y="15" font-family="Arial, DejaVu Sans" font-size="3" font-weight="normal" fill="#f4f3ef" text-anchor="start">видеограф / монтажёр</text>
+<rect x="6" y="18" width="42" height="0.45" rx="0" fill="#68d0bd"/>
+<text x="6" y="24" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#f4f3ef" text-anchor="start">Съёмка • монтаж • реклама</text>
+<text x="6" y="32" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#f4f3ef" text-anchor="start">г. Ваш город, ул. Примерная, 1</text>
+<text x="6" y="40" font-family="Arial, DejaVu Sans" font-size="3.3" font-weight="bold" fill="#f4f3ef" text-anchor="start">+7 (900) 000-00-00</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.8" font-weight="normal" fill="#f4f3ef" text-anchor="start">hello@example.com</text>
+</svg>

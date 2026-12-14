@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>Сладкая ветка</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#623b63"/>
+<circle cx="72" cy="36" r="9" fill="#f4b4a9"/>
+<circle cx="88" cy="40" r="9" fill="#f4b4a9"/>
+<path d="M72 29 Q72 14 82 7 Q84 24 88 31" fill="none" stroke="#fff4e8" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 8 Q65 4 65 15 Q76 18 82 8" fill="#fff4e8" stroke="none" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="59" height="54" rx="0" fill="#623b63"/>
+<text x="6" y="10" font-family="Georgia, DejaVu Serif" font-size="5" font-weight="bold" fill="#fff4e8" text-anchor="start">Сладкая ветка</text>
+<text x="6" y="15" font-family="Arial, DejaVu Sans" font-size="3" font-weight="normal" fill="#fff4e8" text-anchor="start">кондитерская</text>
+<rect x="6" y="18" width="42" height="0.45" rx="0" fill="#f4b4a9"/>
+<text x="6" y="24" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#fff4e8" text-anchor="start">Торты • выпечка • десерты</text>
+<text x="6" y="32" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#fff4e8" text-anchor="start">г. Ваш город, ул. Примерная, 1</text>
+<text x="6" y="40" font-family="Arial, DejaVu Sans" font-size="3.3" font-weight="bold" fill="#fff4e8" text-anchor="start">+7 (900) 000-00-00</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.8" font-weight="normal" fill="#fff4e8" text-anchor="start">hello@example.com</text>
+</svg>

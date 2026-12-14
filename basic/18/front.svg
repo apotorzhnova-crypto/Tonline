@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>polina.</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#a34439"/>
+<path d="M94 3 C45 0 57 45 84 30 S94 5 74 27 S69 60 94 49" fill="none" stroke="#e8a36e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="2.6" font-weight="normal" fill="#fff0d6" text-anchor="start">СТИЛИСТ</text>
+<rect x="6" y="13" width="12" height="0.8" rx="0" fill="#e8a36e"/>
+<text x="6" y="27" font-family="Arial, DejaVu Sans" font-size="8" font-weight="bold" fill="#fff0d6" text-anchor="start">polina.</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.4" font-weight="normal" fill="#fff0d6" text-anchor="start">ВАШ БРЕНД  /  ВАШ СТИЛЬ</text>
+</svg>

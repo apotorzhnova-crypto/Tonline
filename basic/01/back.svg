@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>ЛИСТВА</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#e9dfc9"/>
+<circle cx="81.25" cy="10.0" r="2.6" fill="#c66b49"/>
+<circle cx="79.00430523171858" cy="13.09093367795925" r="2.6" fill="#c66b49"/>
+<circle cx="75.37069476828142" cy="11.910302069950538" r="2.6" fill="#c66b49"/>
+<circle cx="75.37069476828142" cy="8.089697930049462" r="2.6" fill="#c66b49"/>
+<circle cx="79.00430523171858" cy="6.909066322040751" r="2.6" fill="#c66b49"/>
+<circle cx="78" cy="10" r="1.5" fill="#304e46"/>
+<circle cx="92.55" cy="24.0" r="3.64" fill="#c66b49"/>
+<circle cx="89.40602732440601" cy="28.32730714914295" r="3.64" fill="#c66b49"/>
+<circle cx="84.31897267559398" cy="26.674422897930754" r="3.64" fill="#c66b49"/>
+<circle cx="84.31897267559398" cy="21.325577102069246" r="3.64" fill="#c66b49"/>
+<circle cx="89.40602732440601" cy="19.67269285085705" r="3.64" fill="#c66b49"/>
+<circle cx="88" cy="24" r="2.1" fill="#304e46"/>
+<circle cx="74.6" cy="39.0" r="2.08" fill="#c66b49"/>
+<circle cx="72.80344418537486" cy="41.4727469423674" r="2.08" fill="#c66b49"/>
+<circle cx="69.89655581462513" cy="40.52824165596043" r="2.08" fill="#c66b49"/>
+<circle cx="69.89655581462513" cy="37.47175834403957" r="2.08" fill="#c66b49"/>
+<circle cx="72.80344418537486" cy="36.5272530576326" r="2.08" fill="#c66b49"/>
+<circle cx="72" cy="39" r="1.2" fill="#304e46"/>
+<circle cx="95.9" cy="49.0" r="3.12" fill="#c66b49"/>
+<circle cx="93.2051662780623" cy="52.7091204135511" r="3.12" fill="#c66b49"/>
+<circle cx="88.8448337219377" cy="51.29236248394064" r="3.12" fill="#c66b49"/>
+<circle cx="88.8448337219377" cy="46.70763751605936" r="3.12" fill="#c66b49"/>
+<circle cx="93.2051662780623" cy="45.2908795864489" r="3.12" fill="#c66b49"/>
+<circle cx="92" cy="49" r="1.7999999999999998" fill="#304e46"/>
+<circle cx="63.95" cy="3.0" r="1.56" fill="#c66b49"/>
+<circle cx="62.60258313903115" cy="4.854560206775549" r="1.56" fill="#c66b49"/>
+<circle cx="60.42241686096885" cy="4.146181241970323" r="1.56" fill="#c66b49"/>
+<circle cx="60.42241686096885" cy="1.8538187580296774" r="1.56" fill="#c66b49"/>
+<circle cx="62.60258313903115" cy="1.1454397932244504" r="1.56" fill="#c66b49"/>
+<circle cx="62" cy="3" r="0.8999999999999999" fill="#304e46"/>
+<rect x="0" y="0" width="59" height="54" rx="0" fill="#e9dfc9"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="5" font-weight="bold" fill="#304e46" text-anchor="start">ЛИСТВА</text>
+<text x="6" y="15" font-family="Arial, DejaVu Sans" font-size="3" font-weight="normal" fill="#304e46" text-anchor="start">студия визуальных решений</text>
+<rect x="6" y="18" width="42" height="0.45" rx="0" fill="#c66b49"/>
+<text x="6" y="24" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#304e46" text-anchor="start">Айдентика • упаковка • брендинг</text>
+<text x="6" y="32" font-family="Arial, DejaVu Sans" font-size="2.65" font-weight="normal" fill="#304e46" text-anchor="start">г. Ваш город, ул. Примерная, 1</text>
+<text x="6" y="40" font-family="Arial, DejaVu Sans" font-size="3.3" font-weight="bold" fill="#304e46" text-anchor="start">+7 (900) 000-00-00</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.8" font-weight="normal" fill="#304e46" text-anchor="start">hello@example.com</text>
+</svg>

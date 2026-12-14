@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 94 54">
+<title>ЛУНА</title>
+<desc>Trim: 90 x 50 mm, x=2 y=2; safe: x=5 y=5 width=84 height=44.</desc>
+<rect x="0" y="0" width="94" height="54" rx="0" fill="#f0e5d9"/>
+<path d="M79 5 C61 10 62 30 71 38 Q76 44 82 37 L86 31 L82 28 Q87 15 79 5 M79 5 Q94 17 89 47 M70 23 Q74 26 78 23 M73 33 Q77 35 80 32" fill="none" stroke="#b88070" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="6" y="10" font-family="Arial, DejaVu Sans" font-size="2.6" font-weight="normal" fill="#77534e" text-anchor="start">ЖЕНСКИЙ КЛУБ</text>
+<rect x="6" y="13" width="12" height="0.8" rx="0" fill="#b88070"/>
+<text x="6" y="27" font-family="Georgia, DejaVu Serif" font-size="8" font-weight="bold" fill="#77534e" text-anchor="start">ЛУНА</text>
+<text x="6" y="47" font-family="Arial, DejaVu Sans" font-size="2.4" font-weight="normal" fill="#77534e" text-anchor="start">ВАШ БРЕНД  /  ВАШ СТИЛЬ</text>
+</svg>
